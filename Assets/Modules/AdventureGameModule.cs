@@ -470,6 +470,7 @@ public class AdventureGameModule : MonoBehaviour
                         {
                             Debug.LogFormat("[Adventure Game #{0}] Weapon {1} used correctly. Module passed.", moduleId, ItemName(InvValues[SelectedItem]));
                             BombModule.HandlePass();
+                            moduleSolved = true;
                         }
                         else
                         {
